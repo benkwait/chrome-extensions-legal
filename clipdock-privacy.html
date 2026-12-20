@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — ClipDock for Notion</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 740px; margin: 40px auto; padding: 0 20px 60px; color: #0f172a; line-height: 1.65; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 18px; margin-top: 26px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+    .muted { color: #64748b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for ClipDock — Web Clipper &amp; Database Mapper for Notion</h1>
+  <p class="muted">Last updated: December 20, 2026</p>
+
+  <h2>1. Summary</h2>
+  <p>ClipDock clips web pages directly from your browser to your own Notion workspace using Notion's official API. We do not operate a proxy or cloud backend that intercepts, logs, or stores your Notion token, databases, or clipped web content.</p>
+
+  <h2>2. What Data Is Accessed and How It Is Used</h2>
+  <p><strong>Active Webpage Content (On Click Only):</strong> ClipDock uses Chrome's <code>activeTab</code> permission rather than broad background access to all websites. Only when you explicitly click the ClipDock toolbar icon does it read the active tab's title, canonical URL, metadata, selected text, and rendered article blocks so you can preview and save them to Notion or download them as local Markdown.</p>
+  <p><strong>Notion Integration Token &amp; Presets:</strong> Your Notion Internal Integration Token, cached database schemas, saved property presets, and free-tier monthly clip count are stored strictly locally in <code>chrome.storage.local</code> on your device. Your Notion token is sent only to <code>https://api.notion.com</code> when fetching your shared databases or creating a clipped page.</p>
+  <p><strong>Optional Pro License Key:</strong> If you activate an optional ClipDock Pro license key, the key is sent to Polar.sh solely to activate and validate your Pro entitlement.</p>
+
+  <h2>3. Third-Party Services</h2>
+  <p>ClipDock contains zero analytics or tracking scripts. It communicates directly with only two external services when initiated by you:</p>
+  <ul>
+    <li><strong>Notion API</strong> (<code>api.notion.com</code>) — solely to read your shared database schemas and save your clips (<a href="https://www.notion.so/Privacy-Policy-3468d120cf614d4c9014c09f6adc9091" target="_blank" rel="noopener">Notion Privacy Policy</a>).</li>
+    <li><strong>Polar.sh</strong> (<code>api.polar.sh</code>) — solely to process optional Pro purchases externally and verify license keys (<a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener">Polar.sh Privacy Policy</a>).</li>
+  </ul>
+
+  <h2>4. Data Sharing &amp; Sale</h2>
+  <p>We do not sell, rent, or share user data with third parties. Your clips travel strictly between your browser and your own Notion workspace.</p>
+
+  <h2>5. Data Retention &amp; Deletion</h2>
+  <p>All locally stored tokens, presets, and license records can be deleted at any time by clearing extension storage or uninstalling ClipDock. You can also revoke your Notion Internal Integration Token anytime in your Notion settings.</p>
+
+  <h2>6. Changes to This Policy</h2>
+  <p>If our practices change, we will update this page and the "Last updated" date above before publishing a corresponding extension update.</p>
+
+  <h2>7. Contact</h2>
+  <p>For privacy questions or support, email <a href="mailto:ben.kwait@gmail.com">ben.kwait@gmail.com</a>.</p>
+</body>
+</html>
