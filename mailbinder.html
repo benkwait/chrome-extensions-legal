@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MailBinder — Merge &amp; Save Gmail Emails to PDF Locally (Bates Stamps &amp; Redaction)</title>
+  <meta name="description" content="Merge multiple Gmail threads into one searchable PDF binder 100% locally in Chrome or Edge. Includes Cover Page, TOC, Bates numbering, SHA-256 hash &amp; black-box PII redaction. Zero Google OAuth. One-time pricing." />
+  <link rel="canonical" href="https://benkwait.github.io/chrome-extensions-legal/mailbinder.html" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="./">Kwait Labs</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">All Extensions</a>
+        <a href="./mailbinder.html" aria-current="page">MailBinder</a>
+        <a href="./clipdock.html">ClipDock</a>
+        <a href="./mailbinder-privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="kicker">100% Local in Chrome &amp; Edge · Zero Google OAuth · No Subscription</span>
+      <h1>Turn Selected Gmail Threads into Court &amp; Tax-Ready PDF Binders</h1>
+      <p>Combine single or bulk Gmail conversations chronologically into one clean, searchable PDF — with Cover Page, clickable Table of Contents, Bates stamps, SHA-256 fingerprint, and permanent local PII redaction.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/gnldfkobnonohicldmkcmhfolahjecfb" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+        <a class="btn btn-outline" href="https://microsoftedge.microsoft.com/addons/detail/cpecnkkhikjjgfgmelncpdcmlkhacihf" target="_blank" rel="noopener">Add to Microsoft Edge</a>
+        <a class="btn btn-outline" href="https://buy.polar.sh/polar_cl_LojUX1WTlmQMyt0rWAEKzg9x2Lh1l61C8KqWP3pxjeW" target="_blank" rel="noopener">Get 30-Day Pro Pass ($19)</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div id="installedBanner" class="installed-banner" role="status">
+      <strong>MailBinder is installed!</strong> Pin the MailBinder icon in your browser toolbar, open <a href="https://mail.google.com" target="_blank" rel="noopener">mail.google.com</a>, check 1 or more email threads (or open a conversation), and click the MailBinder icon to open the side panel. You can also click <em>Load Demo Binder</em> inside the side panel to preview Pro features immediately.
+    </div>
+
+    <h2 class="section-title" style="margin-top:0;">See MailBinder in Action</h2>
+    <p class="section-sub">Runs right beside Gmail in the Chrome &amp; Edge side panel — compiles searchable vector PDFs with Cover Page, TOC, Bates stamps &amp; black-box PII redaction.</p>
+    <div class="shot-grid">
+      <img src="./assets/mailbinder-1-binder.png" alt="MailBinder side panel selecting multiple Gmail threads to merge into a PDF binder" width="1280" height="800" loading="eager" />
+      <img src="./assets/mailbinder-2-redaction.png" alt="MailBinder compiled PDF cover page, clickable table of contents, Bates stamps, and black-box PII redaction" width="1280" height="800" loading="lazy" />
+    </div>
+
+    <h2 class="section-title">How It Works in 4 Steps</h2>
+    <p class="section-sub">Zero account setup, zero Google OAuth consent screens, and zero third-party cloud uploads.</p>
+    <ol class="steps">
+      <li><strong>Select Emails in Gmail</strong><br />Open any single conversation or check the boxes next to multiple inbox threads (up to 100 at once in Pro).</li>
+      <li><strong>Open MailBinder Side Panel</strong><br />Click the MailBinder toolbar icon. Your selected Gmail threads are detected locally inside your active session.</li>
+      <li><strong>Configure Your Binder</strong><br />Pick Chronological (Oldest First) order, strip duplicate quoted reply chains, and toggle Cover + TOC, Bates stamps, or PII redaction.</li>
+      <li><strong>Save Searchable PDF + Audit Files</strong><br />Click <em>Generate PDF Binder</em>, inspect the clean print layout, and save as vector PDF, standalone HTML archive, or SHA-256 JSON audit log.</li>
+    </ol>
+
+    <h2 class="section-title">Why Professionals Switch from Cloud Tools Like cloudHQ</h2>
+    <p class="section-sub">Built specifically for tax season prep, CPA reviews, legal discovery, custody/small-claims filings, HR records, and landlord-tenant documentation.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>MailBinder (Kwait Labs)</th>
+            <th>Typical Cloud Gmail-to-PDF Tools (e.g., cloudHQ)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Where emails are processed</strong></td>
+            <td class="yes">100% locally inside your browser</td>
+            <td class="no">Uploaded to external conversion servers</td>
+          </tr>
+          <tr>
+            <td><strong>Google OAuth inbox permission</strong></td>
+            <td class="yes">Zero OAuth required</td>
+            <td class="no">Requires granting full Gmail account access</td>
+          </tr>
+          <tr>
+            <td><strong>Chronological oldest-first sorting &amp; quote cleanup</strong></td>
+            <td class="yes">Built-in (Free &amp; Pro)</td>
+            <td>Limited or paid tier</td>
+          </tr>
+          <tr>
+            <td><strong>Cover Page + Clickable Table of Contents</strong></td>
+            <td class="yes">Included in Pro</td>
+            <td>Paid subscription ($14.99/mo)</td>
+          </tr>
+          <tr>
+            <td><strong>Bates Exhibit Stamping &amp; SHA-256 Fingerprint</strong></td>
+            <td class="yes">Built-in (e.g., EXH-0001 / TAX-2026-0001)</td>
+            <td class="no">Not included</td>
+          </tr>
+          <tr>
+            <td><strong>Local Black-Box PII Redaction (SSN, Cards, Phones, Keywords)</strong></td>
+            <td class="yes">Built-in before PDF render</td>
+            <td class="no">Not included</td>
+          </tr>
+          <tr>
+            <td><strong>Pricing</strong></td>
+            <td class="yes">$0 Free · $19 one-time Pass · $39 Lifetime</td>
+            <td class="no">~$14.99/month (~$180/year recurring)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">Simple One-Time Pricing — Zero Auto-Renewal</h2>
+    <p class="section-sub">Start free. Only pay once when you have a real case, audit, or tax binder to compile.</p>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Free Tier</h3>
+        <div class="price">$0 <span>forever</span></div>
+        <p>Up to 3 single-thread Gmail exports per day with chronological sorting, quoted-reply cleanup, and HTML/JSON export.</p>
+        <a class="btn btn-light" style="width:100%;" href="https://chromewebstore.google.com/detail/gnldfkobnonohicldmkcmhfolahjecfb" target="_blank" rel="noopener">Install Free</a>
+      </div>
+
+      <div class="card">
+        <h3>Season / Case Pass</h3>
+        <div class="price">$19 <span>one-time (30 days)</span></div>
+        <p>Unlimited bulk thread merging (up to 100 threads per binder), Cover + TOC, Bates stamps, SHA-256 hash, PII redaction, and watermark-free PDFs.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://buy.polar.sh/polar_cl_LojUX1WTlmQMyt0rWAEKzg9x2Lh1l61C8KqWP3pxjeW" target="_blank" rel="noopener">Get 30-Day Pass ($19)</a>
+      </div>
+
+      <div class="card featured-blue">
+        <h3>Pro Lifetime</h3>
+        <div class="price">$39 <span>one-time forever</span></div>
+        <p>Permanent unlimited access to every legal, tax, and HR export feature plus all future updates. Pays for itself vs. 2 months of cloud subscriptions.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://buy.polar.sh/polar_cl_gJ0WH3f4QHZiqHhlI4soMe1G7ltw99NEBmHI33eKbxd" target="_blank" rel="noopener">Get Pro Lifetime ($39)</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <details>
+      <summary>Does MailBinder ever see or upload my Gmail messages?</summary>
+      <p>Never. MailBinder reads your selected threads strictly inside your local browser session using Gmail's own same-origin print view and compiles the PDF directly in Chrome/Edge. There is no backend server, no Google OAuth grant, and zero analytics.</p>
+    </details>
+    <details>
+      <summary>How does the 30-day Season / Case Pass work? Does it auto-renew?</summary>
+      <p>No. Both the $19 Season/Case Pass and $39 Pro Lifetime are strictly one-time purchases handled via Polar.sh (Merchant of Record). You receive a license key immediately by email to paste into the MailBinder side panel.</p>
+    </details>
+    <details>
+      <summary>Are exported PDFs text-searchable for court e-filing and CPA software?</summary>
+      <p>Yes. MailBinder uses Chrome/Edge's native vector PDF engine so all text, headers, Bates numbers, and TOC entries remain crisp and searchable — while redacted items are permanently replaced with black boxes before rendering.</p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>MailBinder by Kwait Labs · <a href="./mailbinder-privacy.html">Privacy Policy</a></span>
+      <span>Support: <a href="mailto:ben.kwait@gmail.com">ben.kwait@gmail.com</a></span>
+    </div>
+  </footer>
+  <script>
+    if (new URLSearchParams(window.location.search).get('installed') === '1') {
+      document.getElementById('installedBanner').classList.add('show');
+    }
+  </script>
+</body>
+</html>

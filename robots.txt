@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://benkwait.github.io/chrome-extensions-legal/sitemap.xml

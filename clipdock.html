@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClipDock — Direct Notion Web Clipper &amp; Database Property Mapper (Zero Cloud Servers)</title>
+  <meta name="description" content="Clip any rendered webpage, React/Next.js article, or highlight straight into your Notion databases with live property editing, presets, &gt;100-block auto-chunking &amp; local Markdown export." />
+  <link rel="canonical" href="https://benkwait.github.io/chrome-extensions-legal/clipdock.html" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="./">Kwait Labs</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">All Extensions</a>
+        <a href="./mailbinder.html">MailBinder</a>
+        <a href="./clipdock.html" aria-current="page">ClipDock</a>
+        <a href="./clipdock-privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero teal">
+    <div class="hero-inner">
+      <span class="kicker">Direct to Notion Official API · Zero Middleman Servers</span>
+      <h1>Clip Any Rendered Webpage Directly to Your Notion Databases</h1>
+      <p>Edit Status, Tags, Date, Author &amp; Notes before saving, save per-database presets, auto-chunk long articles beyond 100 blocks, and export clean local Markdown (.md) anytime.</p>
+      <div class="cta-row">
+        <a class="btn btn-teal" href="https://chromewebstore.google.com/detail/mcmohlegnbcaehjpgnjfddecclhccfhd" target="_blank" rel="noopener">Add to Chrome (Free)</a>
+        <a class="btn btn-outline" href="https://microsoftedge.microsoft.com/addons/detail/jaeipibaddandcpnlnnajhlnimfnfihp" target="_blank" rel="noopener">Add to Microsoft Edge</a>
+        <a class="btn btn-outline" href="https://buy.polar.sh/polar_cl_V4nJzrQw66O6F6g8JJo79pGS1wvzH8y97MWug1OAXAb" target="_blank" rel="noopener">Get Pro Lifetime ($29)</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div id="installedBanner" class="installed-banner" role="status">
+      <strong>ClipDock is installed!</strong> Follow the 60-second setup below to connect directly to Notion's official API — or click the ClipDock icon on any article right now to test instant local Markdown (.md) export immediately.
+    </div>
+
+    <h2 class="section-title" style="margin-top:0;">See ClipDock in Action</h2>
+    <p class="section-sub">Clip any rendered article or text highlight directly into your Notion database with live property editing and zero middleman servers.</p>
+    <div class="shot-grid">
+      <img src="./assets/clipdock-1-clipper.png" alt="ClipDock popup mapping Notion database properties over a rendered article" width="1280" height="800" loading="eager" />
+      <img src="./assets/clipdock-2-notion-db.png" alt="ClipDock results inside a Notion database with populated tags, status, and author columns" width="1280" height="800" loading="lazy" />
+    </div>
+
+    <h2 class="section-title">60-Second Direct Notion API Setup</h2>
+    <p class="section-sub">Because ClipDock talks directly to <code>api.notion.com</code> from your browser, no third-party server ever sees your Notion workspace or causes clipper outages.</p>
+    <ol class="steps">
+      <li><strong>Create an Internal Integration</strong><br />Go to <a href="https://www.notion.so/profile/integrations" target="_blank" rel="noopener">notion.so/profile/integrations</a>, click <em>New integration</em> (type: Internal), and copy your <code>ntn_...</code> secret token.</li>
+      <li><strong>Share Your Target Database(s)</strong><br />In Notion, open the database you want to clip into &rarr; click <strong>&hellip;</strong> (top-right) &rarr; <strong>Connections</strong> &rarr; select your new integration.</li>
+      <li><strong>Paste Token Once in ClipDock</strong><br />Click the ClipDock icon in Chrome/Edge, paste your token, and click <em>Connect &amp; Load Databases</em>. Your token stays strictly in local browser storage.</li>
+      <li><strong>Map Properties &amp; Clip</strong><br />Edit Tags, Status, Date, Author, or Notes right in the popup, save presets per database, and clip cleanly into native Notion blocks.</li>
+    </ol>
+
+    <h2 class="section-title">How ClipDock Compares to Other Notion Web Clippers</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>ClipDock</th>
+            <th>Official Notion Clipper</th>
+            <th>Cloud Middleman Clippers</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Direct browser-to-Notion API (zero third-party servers)</strong></td>
+            <td class="yes">Yes (100% direct)</td>
+            <td>Notion servers</td>
+            <td class="no">Routes through 3rd-party backend</td>
+          </tr>
+          <tr>
+            <td><strong>Works on JS-rendered SPAs &amp; logged-in pages</strong></td>
+            <td class="yes">Live rendered DOM capture</td>
+            <td class="no">Often drops body text</td>
+            <td>Varies</td>
+          </tr>
+          <tr>
+            <td><strong>Edit Notion DB properties before clipping</strong></td>
+            <td class="yes">8 property types + autofill</td>
+            <td class="no">Title &amp; DB only</td>
+            <td>Usually paid tier</td>
+          </tr>
+          <tr>
+            <td><strong>Long articles (&gt;100 Notion blocks)</strong></td>
+            <td class="yes">Auto-chunked cleanly</td>
+            <td>Often truncates</td>
+            <td>Varies</td>
+          </tr>
+          <tr>
+            <td><strong>Minimal permissions (activeTab only on click)</strong></td>
+            <td class="yes">Yes — zero all-sites access</td>
+            <td>Broad permissions</td>
+            <td class="no">Often requests all-sites access</td>
+          </tr>
+          <tr>
+            <td><strong>Local Markdown (.md) backup export</strong></td>
+            <td class="yes">Unlimited on Free &amp; Pro</td>
+            <td class="no">No</td>
+            <td class="no">Rarely included</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">Transparent Pricing — Monthly or Lifetime</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Free Tier</h3>
+        <div class="price">$0 <span>forever</span></div>
+        <p>20 Notion clips per month to 1 database, URL + 2 editable properties, clean rendered extraction, and unlimited local Markdown (.md) downloads.</p>
+        <a class="btn btn-light" style="width:100%;" href="https://chromewebstore.google.com/detail/mcmohlegnbcaehjpgnjfddecclhccfhd" target="_blank" rel="noopener">Install Free</a>
+      </div>
+
+      <div class="card">
+        <h3>Pro Monthly</h3>
+        <div class="price">$6 <span>/ month</span></div>
+        <p>Unlimited monthly clips, unlimited Notion databases, full database property mapping, saved per-database presets, and inline image/cover capture.</p>
+        <a class="btn btn-teal" style="width:100%;" href="https://buy.polar.sh/polar_cl_wlpivbQjHJ5k0SyVt29oQf7CD7lJF5FZXaJpJ3jT0cI" target="_blank" rel="noopener">Subscribe ($6/mo)</a>
+      </div>
+
+      <div class="card featured-teal">
+        <h3>Pro Lifetime</h3>
+        <div class="price">$29 <span>one-time forever</span></div>
+        <p>Pay once and unlock every ClipDock Pro feature and future update permanently — no monthly subscription fees.</p>
+        <a class="btn btn-teal" style="width:100%;" href="https://buy.polar.sh/polar_cl_V4nJzrQw66O6F6g8JJo79pGS1wvzH8y97MWug1OAXAb" target="_blank" rel="noopener">Buy Lifetime ($29)</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>ClipDock by Kwait Labs · <a href="./clipdock-privacy.html">Privacy Policy</a></span>
+      <span>Support: <a href="mailto:ben.kwait@gmail.com">ben.kwait@gmail.com</a></span>
+    </div>
+  </footer>
+  <script>
+    if (new URLSearchParams(window.location.search).get('installed') === '1') {
+      document.getElementById('installedBanner').classList.add('show');
+    }
+  </script>
+</body>
+</html>
